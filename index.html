@@ -104,7 +104,7 @@
     .btn {
       display: inline-block;
       margin: 6px 5px;
-      padding: 11px 20px;
+      padding: 12px 22px;
       border: 0;
       border-radius: 30px;
       background: var(--rose-dark);
@@ -112,9 +112,13 @@
       text-decoration: none;
       font-weight: 700;
       cursor: pointer;
+      transition: background .2s, transform .2s;
     }
 
-    .btn:hover { filter: brightness(.95); }
+    .btn:hover {
+      background: var(--bordeaux);
+      transform: translateY(-2px);
+    }
 
     .btn.secondary {
       background: white;
@@ -141,13 +145,13 @@
     .cards {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
 
     .card {
       background: white;
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 18px;
       padding: 23px;
       box-shadow: 0 5px 18px rgba(41,37,41,.045);
     }
@@ -160,21 +164,31 @@
 
     .card p { color: var(--grey); }
 
-    .category-card { text-align: center; }
+    .category-card {
+      text-align: center;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 24px rgba(135,52,81,.12);
+    }
 
     .category-photo {
       width: 100%;
-      height: 155px;
+      height: 170px;
       object-fit: contain;
       display: block;
       margin: 0 auto 14px;
       padding: 8px;
       background: var(--rose-light);
-      border-radius: 12px;
+      border-radius: 14px;
     }
 
     .category-card a {
-      color: var(--rose-dark);
+      display: inline-block;
+      margin-top: 12px;
+      color: var(--bordeaux);
       font-weight: 700;
       text-decoration: none;
     }
@@ -182,33 +196,59 @@
     .product-card {
       overflow: hidden;
       padding: 0;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 7px 22px rgba(135,52,81,.10);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 28px rgba(135,52,81,.16);
     }
 
     .product-photo {
-      min-height: 190px;
+      min-height: 250px;
       display: grid;
       place-items: center;
-      padding: 12px;
-      background: var(--rose-light);
+      padding: 15px;
+      background: linear-gradient(135deg, #fbf5f7, #f3e3e9);
       border-bottom: 1px solid var(--border);
     }
 
     .product-photo img {
       width: 100%;
-      height: 220px;
+      height: 260px;
       object-fit: contain;
       display: block;
     }
 
-    .product-info { padding: 18px; }
+    .product-info {
+      padding: 22px;
+      text-align: center;
+    }
 
-    .product-info h3 { margin-bottom: 6px; }
+    .product-info h3 {
+      color: var(--rose-dark);
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .product-info p { color: var(--grey); }
 
     .price {
-      color: var(--bordeaux);
-      font-weight: 700;
-      font-size: 19px;
-      margin-top: 8px;
+      color: var(--bordeaux) !important;
+      font-weight: 800;
+      font-size: 24px;
+      margin: 15px 0;
+    }
+
+    .product-info .btn {
+      display: block;
+      margin: 15px auto 0;
+      padding: 13px 15px;
+      width: 100%;
+      max-width: 260px;
     }
 
     .contact-box {
@@ -230,10 +270,10 @@
 
     .delivery {
       margin-top: 25px;
-      padding: 20px;
+      padding: 22px;
       background: white;
       border: 1px solid var(--border);
-      border-radius: 16px;
+      border-radius: 18px;
       text-align: center;
     }
 
@@ -264,6 +304,17 @@
 
       .hero { padding: 60px 16px; }
       .section { padding: 48px 0; }
+
+      .cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .category-photo { height: 190px; }
+      .product-photo { min-height: 230px; }
+      .product-photo img { height: 240px; }
+
+      .product-info { padding: 20px; }
     }
   </style>
 </head>
@@ -336,7 +387,6 @@
       <p>Un mug, une histoire, un souvenir unique ! Des créations personnalisées réalisées avec soin pour faire plaisir.</p>
     </div>
 
-    <!-- CATÉGORIES AVEC PHOTOS -->
     <div class="cards">
 
       <article class="card category-card">
@@ -383,7 +433,6 @@
 
     </div>
 
-    <!-- FICHES PRODUITS AVEC PHOTOS -->
     <div class="cards" style="margin-top:28px">
 
       <article class="card product-card" id="prenoms">
