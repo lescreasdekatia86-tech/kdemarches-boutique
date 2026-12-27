@@ -26,9 +26,7 @@
       padding: 0;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    html { scroll-behavior: smooth; }
 
     body {
       font-family: Arial, sans-serif;
@@ -37,9 +35,7 @@
       background: var(--white);
     }
 
-    a {
-      color: inherit;
-    }
+    a { color: inherit; }
 
     header {
       background: rgba(255,255,255,.97);
@@ -70,9 +66,7 @@
       text-decoration: none;
     }
 
-    .logo span {
-      color: var(--rose-dark);
-    }
+    .logo span { color: var(--rose-dark); }
 
     .links {
       display: flex;
@@ -86,9 +80,7 @@
       font-weight: 600;
     }
 
-    .links a:hover {
-      color: var(--rose-dark);
-    }
+    .links a:hover { color: var(--rose-dark); }
 
     .hero {
       background: linear-gradient(135deg, var(--rose-light), #fff 75%);
@@ -122,9 +114,7 @@
       cursor: pointer;
     }
 
-    .btn:hover {
-      filter: brightness(.95);
-    }
+    .btn:hover { filter: brightness(.95); }
 
     .btn.secondary {
       background: white;
@@ -132,13 +122,8 @@
       border: 1px solid var(--rose-dark);
     }
 
-    .section {
-      padding: 65px 0;
-    }
-
-    .soft {
-      background: var(--rose-light);
-    }
+    .section { padding: 65px 0; }
+    .soft { background: var(--rose-light); }
 
     .section-head {
       text-align: center;
@@ -151,9 +136,7 @@
       margin-bottom: 10px;
     }
 
-    .section-head p {
-      color: var(--grey);
-    }
+    .section-head p { color: var(--grey); }
 
     .cards {
       display: grid;
@@ -175,12 +158,19 @@
       font-size: 19px;
     }
 
-    .card p {
-      color: var(--grey);
-    }
+    .card p { color: var(--grey); }
 
-    .category-card {
-      text-align: center;
+    .category-card { text-align: center; }
+
+    .category-photo {
+      width: 100%;
+      height: 155px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 14px;
+      padding: 8px;
+      background: var(--rose-light);
+      border-radius: 12px;
     }
 
     .category-card a {
@@ -198,27 +188,21 @@
       min-height: 190px;
       display: grid;
       place-items: center;
-      padding: 18px;
+      padding: 12px;
       background: var(--rose-light);
-      color: var(--grey);
-      text-align: center;
       border-bottom: 1px solid var(--border);
     }
 
     .product-photo img {
       width: 100%;
-      height: 190px;
-      object-fit: cover;
+      height: 220px;
+      object-fit: contain;
       display: block;
     }
 
-    .product-info {
-      padding: 18px;
-    }
+    .product-info { padding: 18px; }
 
-    .product-info h3 {
-      margin-bottom: 6px;
-    }
+    .product-info h3 { margin-bottom: 6px; }
 
     .price {
       color: var(--bordeaux);
@@ -233,13 +217,8 @@
       text-align: center;
     }
 
-    .contact-box p {
-      margin: 8px 0;
-    }
-
-    .center {
-      text-align: center;
-    }
+    .contact-box p { margin: 8px 0; }
+    .center { text-align: center; }
 
     .notice {
       max-width: 800px;
@@ -271,31 +250,20 @@
       font-size: 14px;
     }
 
-    footer a {
-      color: var(--rose);
-    }
+    footer a { color: var(--rose); }
 
     @media (max-width: 700px) {
-      header {
-        position: static;
-      }
+      header { position: static; }
 
-      nav {
-        justify-content: center;
-      }
+      nav { justify-content: center; }
 
       .links {
         justify-content: center;
         gap: 10px 14px;
       }
 
-      .hero {
-        padding: 60px 16px;
-      }
-
-      .section {
-        padding: 48px 0;
-      }
+      .hero { padding: 60px 16px; }
+      .section { padding: 48px 0; }
     }
   </style>
 </head>
@@ -306,7 +274,6 @@
   <div class="wrap">
     <nav aria-label="Navigation principale">
       <a class="logo" href="#accueil">K’démarches <span>& créations</span></a>
-
       <div class="links">
         <a href="#accueil">Accueil</a>
         <a href="#prestations">Assistance</a>
@@ -329,7 +296,6 @@
 
 <section class="section" id="prestations">
   <div class="wrap">
-
     <div class="section-head">
       <h2>Assistance administrative et informatique</h2>
       <p>Un accompagnement adapté à vos besoins et à votre situation, à Chamberet et dans les communes voisines, dans un rayon de 20 km.</p>
@@ -358,55 +324,58 @@
     </div>
 
     <div class="center" style="margin-top:24px">
-      <a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">
-        Prendre rendez-vous
-      </a>
+      <a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a>
     </div>
-
   </div>
 </section>
 
 <section class="section soft" id="boutique">
   <div class="wrap">
-
     <div class="section-head">
       <h2>La boutique – Mugs personnalisés</h2>
       <p>Un mug, une histoire, un souvenir unique ! Des créations personnalisées réalisées avec soin pour faire plaisir.</p>
     </div>
 
+    <!-- CATÉGORIES AVEC PHOTOS -->
     <div class="cards">
 
       <article class="card category-card">
+        <img class="category-photo" src="file_0000000063248243bb56373cc68b4a0c.png" alt="Mug avec prénom" loading="lazy">
         <h3>Mug avec prénom</h3>
         <p>Un prénom, un motif et des couleurs au choix.</p>
         <a href="#prenoms">Voir la catégorie ↓</a>
       </article>
 
       <article class="card category-card">
+        <img class="category-photo" src="mug-texte.jpg" alt="Mug avec texte" loading="lazy">
         <h3>Mug avec texte</h3>
         <p>Une citation, un message ou un mot doux.</p>
         <a href="#textes">Voir la catégorie ↓</a>
       </article>
 
       <article class="card category-card">
+        <img class="category-photo" src="20261221_164656.jpg" alt="Mug avec photo" loading="lazy">
         <h3>Mug avec photo</h3>
         <p>Vos souvenirs préférés imprimés sur un mug.</p>
         <a href="#photos">Voir la catégorie ↓</a>
       </article>
 
       <article class="card category-card">
+        <img class="category-photo" src="mug-dessin-enfant.jpg" alt="Mug avec dessin d’enfant" loading="lazy">
         <h3>Mug avec dessin d’enfant</h3>
         <p>Le dessin de votre enfant sur un mug personnalisé.</p>
         <a href="#dessins">Voir la catégorie ↓</a>
       </article>
 
       <article class="card category-card">
+        <img class="category-photo" src="mug-plusieurs-photos.jpg" alt="Mug avec plusieurs photos" loading="lazy">
         <h3>Mug avec plusieurs photos</h3>
         <p>Plusieurs souvenirs réunis sur un même mug.</p>
         <a href="#plusieurs-photos">Voir la catégorie ↓</a>
       </article>
 
       <article class="card category-card">
+        <img class="category-photo" src="mug-creation-sur-mesure.jpg" alt="Création complexe sur mesure" loading="lazy">
         <h3>Création complexe sur mesure</h3>
         <p>Une création imaginée spécialement pour vous.</p>
         <a href="#sur-mesure">Voir la catégorie ↓</a>
@@ -414,107 +383,78 @@
 
     </div>
 
+    <!-- FICHES PRODUITS AVEC PHOTOS -->
     <div class="cards" style="margin-top:28px">
 
-      <!-- MUG AVEC PRÉNOM -->
       <article class="card product-card" id="prenoms">
         <div class="product-photo">
-          <img src="file_0000000063248243bb56373cc68b4a0c.png" alt="Mug personnalisé avec prénom">
+          <img src="file_0000000063248243bb56373cc68b4a0c.png" alt="Mug personnalisé avec prénom" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Mug avec prénom</h3>
           <p>Un mug blanc personnalisé avec le prénom de votre choix. Une création unique réalisée avec soin.</p>
           <p class="price">10,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20pr%C3%A9nom%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20le%20pr%C3%A9nom%20souhait%C3%A9%20%3A" target="_blank" rel="noopener noreferrer">
-            Commander sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20pr%C3%A9nom%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20le%20pr%C3%A9nom%20souhait%C3%A9%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
         </div>
       </article>
 
-      <!-- MUG AVEC TEXTE -->
       <article class="card product-card" id="textes">
         <div class="product-photo">
-          Ajoutez ici une photo de mug avec texte
+          <img src="mug-texte.jpg" alt="Mug personnalisé avec texte" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Mug avec texte</h3>
           <p>Un message, une citation ou un mot doux pour faire plaisir à une personne spéciale.</p>
           <p class="price">10,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20texte%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20mon%20texte%20%3A" target="_blank" rel="noopener noreferrer">
-            Commander sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20texte%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20mon%20texte%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
         </div>
       </article>
 
-      <!-- MUG AVEC PHOTO -->
       <article class="card product-card" id="photos">
         <div class="product-photo">
           <img src="20261221_164656.jpg" alt="Mug personnalisé avec photo" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Mug avec photo</h3>
           <p>Un mug personnalisé avec votre photo préférée pour conserver un joli souvenir.</p>
           <p class="price">11,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20photo%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20ma%20photo." target="_blank" rel="noopener noreferrer">
-            Commander sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20photo%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20ma%20photo." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
         </div>
       </article>
 
-      <!-- MUG AVEC DESSIN D'ENFANT -->
       <article class="card product-card" id="dessins">
         <div class="product-photo">
-          Ajoutez ici une photo de mug avec dessin d'enfant
+          <img src="mug-dessin-enfant.jpg" alt="Mug avec dessin d’enfant" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Mug avec dessin d’enfant</h3>
           <p>Transformez le dessin de votre enfant en un souvenir personnalisé et original.</p>
           <p class="price">11,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20dessin%20d%27enfant%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20le%20dessin." target="_blank" rel="noopener noreferrer">
-            Commander sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20dessin%20d%27enfant%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20le%20dessin." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
         </div>
       </article>
 
-      <!-- MUG AVEC PLUSIEURS PHOTOS -->
       <article class="card product-card" id="plusieurs-photos">
         <div class="product-photo">
-          Ajoutez ici une photo de mug avec plusieurs photos
+          <img src="mug-plusieurs-photos.jpg" alt="Mug avec plusieurs photos" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Mug avec plusieurs photos</h3>
           <p>Réunissez plusieurs souvenirs et photos sur un seul mug personnalisé.</p>
           <p class="price">12,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20plusieurs%20photos%20au%20prix%20de%2012%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20mes%20photos." target="_blank" rel="noopener noreferrer">
-            Commander sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20plusieurs%20photos%20au%20prix%20de%2012%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20mes%20photos." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
         </div>
       </article>
 
-      <!-- CRÉATION COMPLEXE SUR MESURE -->
       <article class="card product-card" id="sur-mesure">
         <div class="product-photo">
-          Ajoutez ici une photo de création complexe sur mesure
+          <img src="mug-creation-sur-mesure.jpg" alt="Création complexe sur mesure" loading="lazy">
         </div>
-
         <div class="product-info">
           <h3>Création complexe sur mesure</h3>
           <p>Une création personnalisée imaginée selon vos envies, vos idées et votre projet.</p>
           <p class="price">À partir de 13,90 €</p>
-
-          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20cr%C3%A9ation%20complexe%20sur%20mesure%20%C3%A0%20partir%20de%2013%2C90%20%E2%82%AC.%20Voici%20mon%20id%C3%A9e%20%3A" target="_blank" rel="noopener noreferrer">
-            Demander un devis sur WhatsApp
-          </a>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20cr%C3%A9ation%20complexe%20sur%20mesure%20%C3%A0%20partir%20de%2013%2C90%20%E2%82%AC.%20Voici%20mon%20id%C3%A9e%20%3A" target="_blank" rel="noopener noreferrer">Demander un devis sur WhatsApp</a>
         </div>
       </article>
 
@@ -528,7 +468,6 @@
     <p class="notice">
       Personnalisation sur demande. Une idée cadeau originale pour toutes les occasions : anniversaire, fête des mères, fête des pères, maîtresse, nounou et bien d’autres événements.
     </p>
-
   </div>
 </section>
 
@@ -549,7 +488,6 @@
       <p>Pour l’assistance administrative, chaque situation étant différente, les tarifs sont établis sur demande selon la prestation souhaitée.</p>
       <p>Les mugs personnalisés sont proposés à partir de 10,90 €, selon le modèle choisi.</p>
     </div>
-
     <div class="center">
       <a class="btn" href="#contact">Demander un renseignement</a>
     </div>
@@ -561,17 +499,13 @@
     <div class="section-head">
       <h2>Prendre rendez-vous</h2>
       <p>Réservez votre créneau en ligne pour bénéficier d’un accompagnement personnalisé.</p>
-
-      <a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">
-        Réserver mon rendez-vous
-      </a>
+      <a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">Réserver mon rendez-vous</a>
     </div>
   </div>
 </section>
 
 <section class="section soft" id="contact">
   <div class="wrap">
-
     <div class="section-head">
       <h2>Me contacter</h2>
       <p>Je suis à votre disposition pour répondre à vos questions et discuter de votre projet de mug personnalisé.</p>
@@ -581,32 +515,11 @@
       <p><strong>K’démarches & créations</strong></p>
       <p>📍 Chamberet et ses alentours (rayon de 20 km)</p>
       <p>Accueil à domicile ou déplacement chez vous pour l’assistance.</p>
-
-      <p>
-        <a class="btn" href="tel:+33668026342">
-          Appeler : 06 68 02 63 42
-        </a>
-      </p>
-
-      <p>
-        <a class="btn" href="https://wa.me/33668026342" target="_blank" rel="noopener noreferrer">
-          Me contacter sur WhatsApp
-        </a>
-      </p>
-
-      <p>
-        <a class="btn" href="mailto:lescreasdekatia86@gmail.com">
-          M’envoyer un e-mail
-        </a>
-      </p>
-
-      <p>
-        <a class="btn secondary" href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">
-          ⭐ Laisser un avis Google
-        </a>
-      </p>
+      <p><a class="btn" href="tel:+33668026342">Appeler : 06 68 02 63 42</a></p>
+      <p><a class="btn" href="https://wa.me/33668026342" target="_blank" rel="noopener noreferrer">Me contacter sur WhatsApp</a></p>
+      <p><a class="btn" href="mailto:lescreasdekatia86@gmail.com">M’envoyer un e-mail</a></p>
+      <p><a class="btn secondary" href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">⭐ Laisser un avis Google</a></p>
     </div>
-
   </div>
 </section>
 
@@ -615,10 +528,7 @@
     <div class="section-head">
       <h2>Confidentialité et protection des données</h2>
       <p>Vos informations personnelles et vos documents sont traités avec attention et confidentialité.</p>
-
-      <a class="btn" href="charte-confidentialite.pdf" target="_blank" rel="noopener noreferrer">
-        Consulter la charte de confidentialité
-      </a>
+      <a class="btn" href="charte-confidentialite.pdf" target="_blank" rel="noopener noreferrer">Consulter la charte de confidentialité</a>
     </div>
   </div>
 </section>
@@ -635,9 +545,7 @@
   <p>© 2026 K’démarches & créations</p>
   <p>Assistance administrative, informatique et créations personnalisées</p>
   <p>
-    <a href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">
-      Laisser un avis Google
-    </a>
+    <a href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">Laisser un avis Google</a>
   </p>
 </footer>
 
