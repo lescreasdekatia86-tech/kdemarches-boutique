@@ -1,248 +1,318 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="QVFRiiaRbegtadq2SsrsZ4d7Gu3vccKXUr8Ixomyb1s">
-<meta name="description" content="K’démarches & créations : assistance administrative et informatique et mugs personnalisés à Chamberet et alentours.">
-<title>K’démarches & créations</title>
-<style>
-:root {
---rose:#e8cbd5;
---rose-light:#fbf5f7;
---rose-dark:#b77f94;
---bordeaux:#873451;
---dark:#292529;
---grey:#716970;
---border:#eadde2;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:var(--dark);line-height:1.7}
-a{color:inherit}
-.wrap{width:min(1100px,90%);margin:auto}
-header{background:white;padding:16px 0;border-bottom:1px solid #eee}
-nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-.logo{font-size:21px;font-weight:bold;text-decoration:none}
-.logo span{color:var(--rose-dark)}
-.links{display:flex;flex-wrap:wrap;gap:15px}
-.links a{text-decoration:none;font-size:14px;font-weight:bold}
-.hero{background:linear-gradient(135deg,var(--rose-light),white);text-align:center;padding:75px 20px}
-.hero h1{font-size:clamp(29px,5vw,42px);line-height:1.2;margin-bottom:20px}
-.hero p{max-width:760px;margin:0 auto 25px;color:var(--grey);font-size:18px}
-.btn{display:inline-block;margin:6px;padding:12px 22px;border-radius:30px;background:var(--rose-dark);color:white;text-decoration:none;font-weight:bold}
-.btn:hover{background:var(--bordeaux)}
-.btn.secondary{background:white;color:var(--rose-dark);border:1px solid var(--rose-dark)}
-.section{padding:60px 0}
-.soft{background:var(--rose-light)}
-.section-head{text-align:center;max-width:760px;margin:0 auto 32px}
-.section-head h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
-.section-head p{color:var(--grey);margin:8px 0}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{background:white;border:1px solid var(--border);border-radius:18px;padding:23px;box-shadow:0 5px 18px #2925290b}
-.card h3{color:var(--rose-dark);margin-bottom:10px;font-size:20px}
-.card p{color:var(--grey)}
-.product-card{overflow:hidden;padding:0;text-align:center}
-.product-photo{min-height:230px;display:grid;place-items:center;background:linear-gradient(135deg,#fbf5f7,#f3e3e9);font-size:90px}
-.product-info{padding:25px}
-.product-info h3{font-size:22px}
-.price{color:var(--bordeaux)!important;font-size:25px;font-weight:bold;margin:15px 0}
-.product-info .btn{display:block;max-width:280px;margin:15px auto}
-.delivery{margin-top:25px;padding:22px;background:white;border:1px solid var(--border);border-radius:18px;text-align:center}
-.delivery h3{color:var(--bordeaux)}
-.contact-box{max-width:720px;margin:auto;text-align:center}
-.contact-box p{margin:10px 0}
-.center{text-align:center}
-.notice{text-align:center;color:var(--grey);font-size:14px;margin-top:20px}
-footer{padding:28px 15px;background:var(--dark);color:white;text-align:center;font-size:14px}
-footer a{color:var(--rose)}
-@media(max-width:700px){
-nav{justify-content:center}
-.links{justify-content:center;gap:10px}
-.hero{padding:55px 15px}
-.section{padding:45px 0}
-.cards{grid-template-columns:1fr}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="QVFRiiaRbegtadq2SsrsZ4d7Gu3vccKXUr8Ixomyb1s">
+  <meta name="description" content="K’démarches & créations à Chamberet : aide administrative et informatique, mugs personnalisés et créations cadeaux.">
+  <title>K’démarches & créations – Aide administrative et mugs personnalisés</title>
+  <style>
+    :root {
+      --rose: #e8cbd5;
+      --rose-light: #fbf5f7;
+      --rose-dark: #b77f94;
+      --bordeaux: #873451;
+      --dark: #292529;
+      --grey: #716970;
+      --border: #eadde2;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--dark);
+      background: var(--rose-light);
+      line-height: 1.6;
+    }
+    a { color: var(--bordeaux); }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      color: var(--bordeaux);
+      font-size: 1.35rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; }
+    nav a {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: .94rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--bordeaux); }
+    .hero {
+      text-align: center;
+      padding: 72px 20px;
+      background: linear-gradient(135deg, var(--rose), var(--rose-light));
+    }
+    .hero-inner, .section-inner { max-width: 1100px; margin: auto; }
+    h1 { color: var(--bordeaux); font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 14px; }
+    h2 { color: var(--bordeaux); font-size: 2rem; margin: 0 0 18px; text-align: center; }
+    h3 { color: var(--bordeaux); margin-top: 0; }
+    .hero p { max-width: 720px; margin: 0 auto 24px; font-size: 1.1rem; }
+    .button {
+      display: inline-block;
+      background: var(--bordeaux);
+      color: var(--white);
+      padding: 12px 21px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+      margin: 5px;
+    }
+    .button.secondary { background: var(--white); color: var(--bordeaux); border: 1px solid var(--bordeaux); }
+    section { padding: 58px 20px; }
+    .intro { text-align: center; max-width: 760px; margin: 0 auto 28px; color: var(--grey); }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+      margin-top: 28px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 5px 18px rgba(80, 40, 55, .06);
+    }
+    .card-content { padding: 22px; }
+    .card p:last-child { margin-bottom: 0; }
+    .product-photo {
+      min-height: 155px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: var(--rose);
+      color: var(--bordeaux);
+      font-size: 3rem;
+    }
+    .collection-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 16px 16px 0 0;
+    }
+    .price {
+      color: var(--bordeaux);
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin: 14px 0;
+    }
+    .soft { background: var(--rose-light); }
+    .white-section { background: var(--white); }
+    .two-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .info-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    ul { padding-left: 22px; }
+    .center { text-align: center; }
+    footer {
+      text-align: center;
+      background: var(--bordeaux);
+      color: var(--white);
+      padding: 28px 20px;
+    }
+    footer a { color: var(--white); }
+    @media (max-width: 650px) {
+      .header-inner { justify-content: center; }
+      nav { justify-content: center; }
+      .hero { padding: 52px 18px; }
+      section { padding: 44px 16px; }
+    }
+  </style>
 </head>
 <body>
 
 <header>
-<div class="wrap">
-<nav>
-<a class="logo" href="#accueil">K’démarches <span>& créations</span></a>
-<div class="links">
-<a href="#accueil">Accueil</a>
-<a href="#prestations">Assistance</a>
-<a href="#boutique">Boutique mugs</a>
-<a href="#apropos">Qui suis-je ?</a>
-<a href="#contact">Contact</a>
-</div>
-</nav>
-</div>
+  <div class="header-inner">
+    <a class="brand" href="#accueil">K’démarches & créations</a>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#prestations">Prestations</a>
+      <a href="#boutique">Boutique</a>
+      <a href="#apropos">À propos</a>
+      <a href="#rendezvous">Rendez-vous</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero" id="accueil">
-<div class="wrap">
-<h1>K’démarches & créations</h1>
-<p>Deux activités, une même envie : vous accompagner avec écoute et bienveillance, et créer des objets personnalisés qui vous ressemblent.</p>
-<a class="btn" href="#prestations">Découvrir l’assistance</a>
-<a class="btn secondary" href="#boutique">Découvrir les mugs</a>
-</div>
-</section>
+<main>
+  <section class="hero" id="accueil">
+    <div class="hero-inner">
+      <h1>K’démarches & créations</h1>
+      <p>Un accompagnement administratif et informatique avec écoute, patience et bienveillance, ainsi que des mugs personnalisés pour offrir ou se faire plaisir.</p>
+      <a class="button" href="#prestations">Découvrir mes services</a>
+      <a class="button secondary" href="#boutique">Découvrir la boutique</a>
+    </div>
+  </section>
 
-<section class="section" id="prestations">
-<div class="wrap">
-<div class="section-head">
-<h2>Assistance administrative et informatique</h2>
-<p>Un accompagnement adapté à vos besoins à Chamberet et dans les communes voisines, dans un rayon de 20 km.</p>
-</div>
-<div class="cards">
-<article class="card">
-<h3>Aide administrative</h3>
-<p>Aide à la rédaction de courriers, constitution de dossiers, classement et accompagnement dans vos démarches administratives.</p>
-</article>
-<article class="card">
-<h3>Aide informatique</h3>
-<p>Accompagnement dans l’utilisation de votre ordinateur, téléphone, messagerie et outils numériques.</p>
-</article>
-<article class="card">
-<h3>Démarches en ligne</h3>
-<p>Aide pour remplir vos formulaires et effectuer vos démarches sur Internet.</p>
-</article>
-<article class="card">
-<h3>Accompagnement personnalisé</h3>
-<p>Une aide adaptée à votre rythme pour vous simplifier le quotidien.</p>
-</article>
-</div>
-<div class="center">
-<a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a>
-</div>
-</div>
-</section>
+  <section id="prestations" class="white-section">
+    <div class="section-inner">
+      <h2>Aide administrative et informatique</h2>
+      <p class="intro">Je vous accompagne dans vos démarches du quotidien, à votre rythme, avec simplicité et confidentialité.</p>
+      <div class="cards">
+        <article class="card"><div class="card-content">
+          <h3>Aide administrative</h3>
+          <p>Classement, rédaction de courriers, aide à la compréhension de documents et accompagnement dans vos démarches.</p>
+        </div></article>
+        <article class="card"><div class="card-content">
+          <h3>Aide informatique</h3>
+          <p>Prise en main de votre ordinateur, tablette ou smartphone, aide aux réglages et aux usages du quotidien.</p>
+        </div></article>
+        <article class="card"><div class="card-content">
+          <h3>Démarches en ligne</h3>
+          <p>Accompagnement pour utiliser les sites et services en ligne, créer un compte ou remplir un formulaire.</p>
+        </div></article>
+        <article class="card"><div class="card-content">
+          <h3>Accompagnement personnalisé</h3>
+          <p>Un temps d’échange adapté à vos besoins, à domicile ou dans un lieu convenu ensemble.</p>
+        </div></article>
+      </div>
+      <p class="center" style="margin-top:28px"><a class="button" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener">Prendre rendez-vous</a></p>
+    </div>
+  </section>
 
-<section class="section soft" id="boutique">
-<div class="wrap">
-<div class="section-head">
-<h2>La boutique – Mugs personnalisés</h2>
-<p>Découvrez nos deux collections de mugs blancs illustrés, réalisés avec soin. Le prénom de votre choix peut être ajouté à votre commande.</p>
-</div>
+  <section id="boutique" class="soft">
+    <div class="section-inner">
+      <h2>La boutique des mugs personnalisés</h2>
+      <p class="intro">Des créations réalisées avec soin pour faire plaisir, célébrer une passion ou offrir un cadeau unique. Chaque mug est blanc et personnalisé sur demande.</p>
+      <div class="cards">
+        <article class="card" id="metiers">
+          <div class="product-photo" aria-label="Illustration tasse et création">☕ 🎨</div>
+          <div class="card-content">
+            <h3>Collection Métiers et passions</h3>
+            <p>Des mugs inspirés des métiers, des passions et des petits clins d’œil du quotidien.</p>
+            <p><strong>Quelques idées :</strong> ATSEM, maîtresse, infirmière, assistante maternelle, aide-soignante, coiffeuse et bien d’autres.</p>
+            <p>Un prénom ou un petit texte peut être ajouté sur demande, selon le modèle.</p>
+            <p class="price">13,90 €</p>
+            <a class="button" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20M%C3%A9tiers%20et%20passions." target="_blank" rel="noopener">Commander sur WhatsApp</a>
+          </div>
+        </article>
 
-<!-- COLLECTION 1 -->
-<div class="cards">
+        <article class="card" id="animaux">
+          <img class="collection-image" src="file_00000000d9f8921087a9f4e31804efa8.png" alt="Collection de mugs Animaux et compagnons">
+          <div class="card-content">
+            <h3>Collection Animaux et compagnons</h3>
+            <p>Des mugs dédiés à nos compagnons à quatre pattes et aux animaux qui nous font craquer.</p>
+            <p><strong>Quelques modèles :</strong> Pupuce, berger australien, chat roux, Labrador, Golden Retriever, cheval et autres animaux sur demande.</p>
+            <p>Possibilité de demander un prénom pour personnaliser votre mug.</p>
+            <p class="price">12,90 €</p>
+            <a class="button" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20Animaux%20et%20compagnons." target="_blank" rel="noopener">Commander sur WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <p class="intro" style="margin-top:25px">Livraison possible. Les frais de livraison sont en supplément et seront précisés lors de la commande. Pour commander, contactez-moi sur WhatsApp afin de choisir votre modèle et de préciser votre personnalisation.</p>
+    </div>
+  </section>
 
-<article class="card product-card" id="metiers">
-<div class="product-photo">☕ 🎨</div>
-<div class="product-info">
-<h3>Collection Métiers et passions</h3>
-<p>Des illustrations pleines d’humour pour célébrer votre métier ou votre passion.</p>
-<p>Thèmes disponibles : ATSEM, maîtresse, infirmière, assistante maternelle, aide-soignante, coiffeuse et bien d’autres.</p>
-<p>Prénom personnalisable sur demande.</p>
-<p class="price">13,90 €</p>
-<a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20M%C3%A9tiers%20et%20passions%20%C3%A0%2013%2C90%20%E2%82%AC.%20Le%20th%C3%A8me%20souhait%C3%A9%20est%20%3A%20.%20Le%20pr%C3%A9nom%20%C3%A0%20ajouter%20est%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
-</div>
-</article>
+  <section id="apropos" class="white-section">
+    <div class="section-inner">
+      <h2>À propos</h2>
+      <div class="two-columns">
+        <div class="info-box">
+          <h3>Un accompagnement humain</h3>
+          <p>Avec K’démarches & créations, je souhaite proposer un service de proximité fondé sur l’écoute, la patience et la bienveillance. Je prends le temps de comprendre votre besoin et de vous accompagner pas à pas.</p>
+        </div>
+        <div class="info-box">
+          <h3>Des créations personnalisées</h3>
+          <p>Je réalise également des mugs personnalisés, pensés comme de petites attentions à offrir ou à s’offrir. Chaque demande est étudiée avec soin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- COLLECTION 2 -->
-<article class="card product-card" id="animaux">
-<div class="product-photo">🐾 ☕</div>
-<div class="product-info">
-<h3>Collection Animaux et compagnons</h3>
-<p>Des compagnons à quatre pattes mis à l’honneur avec une touche d’humour.</p>
-<p>Modèles disponibles : Pupuce, berger australien, chat roux, Labrador, Golden Retriever et cheval.</p>
-<p>Prénom personnalisable sur demande.</p>
-<p class="price">12,90 €</p>
-<a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20Animaux%20et%20compagnons%20%C3%A0%2012%2C90%20%E2%82%AC.%20Le%20mod%C3%A8le%20souhait%C3%A9%20est%20%3A%20.%20Le%20pr%C3%A9nom%20%C3%A0%20ajouter%20est%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
-</div>
-</article>
+  <section id="tarifs" class="soft">
+    <div class="section-inner">
+      <h2>Tarifs et informations</h2>
+      <p class="intro">Pour les prestations administratives et informatiques, contactez-moi afin de préciser votre besoin et d’obtenir les informations adaptées. Les prix des deux collections de mugs sont indiqués directement sur leurs fiches dans la boutique.</p>
+      <div class="info-box center">
+        <p><strong>Pour les mugs :</strong> livraison possible, frais de livraison en supplément.</p>
+        <p>La commande et les détails de personnalisation se définissent directement par WhatsApp.</p>
+      </div>
+    </div>
+  </section>
 
-</div>
+  <section id="rendezvous" class="white-section">
+    <div class="section-inner center">
+      <h2>Prendre rendez-vous</h2>
+      <p class="intro">Vous souhaitez être accompagné dans une démarche administrative ou informatique ? Choisissez un créneau pour que nous puissions échanger sur votre besoin.</p>
+      <a class="button" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener">Accéder à mon agenda</a>
+    </div>
+  </section>
 
-<div class="delivery">
-<h3>Livraison possible</h3>
-<p>Les créations peuvent être livrées. Les frais de livraison sont en supplément et seront précisés lors de la commande.</p>
-</div>
-<p class="notice">Mugs blancs. Ajout d’un prénom possible sur demande. Pour commander, indiquez le modèle choisi et le prénom souhaité par WhatsApp.</p>
-</div>
-</section>
+  <section id="contact" class="soft">
+    <div class="section-inner">
+      <h2>Me contacter</h2>
+      <div class="two-columns">
+        <div class="info-box">
+          <h3>K’démarches & créations</h3>
+          <p><strong>Email :</strong> <a href="mailto:lescreasdekatia86@gmail.com">lescreasdekatia86@gmail.com</a></p>
+          <p><strong>Téléphone / WhatsApp :</strong> <a href="https://wa.me/33668026342" target="_blank" rel="noopener">06 68 02 63 42</a></p>
+          <p><strong>Secteur :</strong> Chamberet et communes environnantes, dans un rayon d’environ 20 km.</p>
+        </div>
+        <div class="info-box">
+          <h3>Votre avis compte</h3>
+          <p>Votre retour m’aide à faire connaître K’démarches & créations et à améliorer mes services.</p>
+          <a class="button" href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener">Déposer un avis Google</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="section" id="apropos">
-<div class="wrap">
-<div class="section-head">
-<h2>Qui suis-je ?</h2>
-<p>Je vous propose un accompagnement humain, personnalisé et bienveillant pour vous aider dans vos démarches administratives et informatiques.</p>
-<p>Je réalise également des créations personnalisées avec soin.</p>
-<p>Mon objectif : vous simplifier le quotidien et donner vie à vos idées.</p>
-</div>
-</div>
-</section>
+  <section id="confidentialite" class="white-section">
+    <div class="section-inner center">
+      <h2>Confidentialité</h2>
+      <p class="intro">Les informations échangées dans le cadre de l’accompagnement sont traitées avec discrétion. Vous pouvez consulter la charte de confidentialité ci-dessous.</p>
+      <a class="button secondary" href="charte-confidentialite.pdf" target="_blank" rel="noopener">Consulter la charte de confidentialité (PDF)</a>
+    </div>
+  </section>
 
-<section class="section soft" id="tarifs">
-<div class="wrap">
-<div class="section-head">
-<h2>Tarifs</h2>
-<p>Pour l’assistance administrative, les tarifs sont établis sur demande selon la prestation souhaitée.</p>
-<p>Les tarifs des mugs sont indiqués directement sur chaque fiche produit dans la boutique.</p>
-<p>Frais de livraison en supplément.</p>
-</div>
-<div class="center">
-<a class="btn" href="#contact">Demander un renseignement</a>
-</div>
-</div>
-</section>
-
-<section class="section" id="rendezvous">
-<div class="wrap">
-<div class="section-head">
-<h2>Prendre rendez-vous</h2>
-<p>Réservez votre créneau en ligne pour bénéficier d’un accompagnement personnalisé.</p>
-<a class="btn" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener noreferrer">Réserver mon rendez-vous</a>
-</div>
-</div>
-</section>
-
-<section class="section soft" id="contact">
-<div class="wrap">
-<div class="section-head">
-<h2>Me contacter</h2>
-<p>Je suis à votre disposition pour répondre à vos questions et discuter de votre projet de mug personnalisé.</p>
-</div>
-<div class="contact-box card">
-<p><strong>K’démarches & créations</strong></p>
-<p>📍 Chamberet et ses alentours (rayon de 20 km)</p>
-<p>Accueil à domicile ou déplacement chez vous pour l’assistance.</p>
-<p><a class="btn" href="tel:+33668026342">Appeler : 06 68 02 63 42</a></p>
-<p><a class="btn" href="https://wa.me/33668026342" target="_blank" rel="noopener noreferrer">Me contacter sur WhatsApp</a></p>
-<p><a class="btn" href="mailto:lescreasdekatia86@gmail.com">M’envoyer un e-mail</a></p>
-<p><a class="btn secondary" href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">⭐ Laisser un avis Google</a></p>
-</div>
-</div>
-</section>
-
-<section class="section" id="confidentialite">
-<div class="wrap">
-<div class="section-head">
-<h2>Confidentialité et protection des données</h2>
-<p>Vos informations personnelles et vos documents sont traités avec attention et confidentialité.</p>
-<a class="btn" href="charte-confidentialite.pdf" target="_blank" rel="noopener noreferrer">Consulter la charte de confidentialité</a>
-</div>
-</div>
-</section>
-
-<section class="section soft">
-<div class="wrap section-head">
-<h2>Nos services autour de Chamberet</h2>
-<p>K’démarches & créations vous accueille à Chamberet et se déplace à domicile dans les communes voisines, notamment à Treignac, Meilhards, Affieux, Soudaine-Lavadière, Peyrissac et dans les environs, dans un rayon de 20 km.</p>
-<p>Aide administrative à Chamberet, assistance informatique à domicile et accompagnement dans les démarches en ligne en Corrèze.</p>
-</div>
-</section>
+  <section id="secteur" class="soft">
+    <div class="section-inner center">
+      <h2>Communes desservies</h2>
+      <p>Chamberet, Treignac, Meilhards, Affieux, Soudaine-Lavinadière, Peyrissac et les communes proches, dans un rayon d’environ 20 km selon les demandes.</p>
+    </div>
+  </section>
+</main>
 
 <footer>
-<p>© 2026 K’démarches & créations</p>
-<p>Assistance administrative, informatique et créations personnalisées</p>
-<p><a href="https://g.page/r/CXs85VkcAdKCECE/review" target="_blank" rel="noopener noreferrer">Laisser un avis Google</a></p>
+  <p><strong>K’démarches & créations</strong></p>
+  <p>Aide administrative et informatique – Mugs personnalisés</p>
+  <p>© <span id="year"></span> K’démarches & créations. Tous droits réservés.</p>
 </footer>
 
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
