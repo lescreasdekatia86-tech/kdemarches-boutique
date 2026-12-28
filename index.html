@@ -8,139 +8,42 @@
   <title>K’démarches & créations – Aide administrative et mugs personnalisés</title>
   <style>
     :root {
-      --rose: #e8cbd5;
-      --rose-light: #fbf5f7;
-      --rose-dark: #b77f94;
-      --bordeaux: #873451;
-      --dark: #292529;
-      --grey: #716970;
-      --border: #eadde2;
-      --white: #ffffff;
+      --rose: #e8cbd5; --rose-light: #fbf5f7; --rose-dark: #b77f94;
+      --bordeaux: #873451; --dark: #292529; --grey: #716970;
+      --border: #eadde2; --white: #ffffff;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--dark);
-      background: var(--rose-light);
-      line-height: 1.6;
-    }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--dark); background: var(--rose-light); line-height: 1.6; }
     a { color: var(--bordeaux); }
-    header {
-      background: var(--white);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .header-inner {
-      max-width: 1100px;
-      margin: auto;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-    .brand {
-      color: var(--bordeaux);
-      font-size: 1.35rem;
-      font-weight: 700;
-      text-decoration: none;
-    }
+    header { background: var(--white); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+    .header-inner { max-width: 1100px; margin: auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+    .brand { color: var(--bordeaux); font-size: 1.35rem; font-weight: 700; text-decoration: none; }
     nav { display: flex; flex-wrap: wrap; gap: 12px; }
-    nav a {
-      color: var(--dark);
-      text-decoration: none;
-      font-size: .94rem;
-      font-weight: 600;
-    }
+    nav a { color: var(--dark); text-decoration: none; font-size: .94rem; font-weight: 600; }
     nav a:hover { color: var(--bordeaux); }
-    .hero {
-      text-align: center;
-      padding: 72px 20px;
-      background: linear-gradient(135deg, var(--rose), var(--rose-light));
-    }
+    .hero { text-align: center; padding: 72px 20px; background: linear-gradient(135deg, var(--rose), var(--rose-light)); }
     .hero-inner, .section-inner { max-width: 1100px; margin: auto; }
     h1 { color: var(--bordeaux); font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 14px; }
     h2 { color: var(--bordeaux); font-size: 2rem; margin: 0 0 18px; text-align: center; }
     h3 { color: var(--bordeaux); margin-top: 0; }
     .hero p { max-width: 720px; margin: 0 auto 24px; font-size: 1.1rem; }
-    .button {
-      display: inline-block;
-      background: var(--bordeaux);
-      color: var(--white);
-      padding: 12px 21px;
-      border-radius: 30px;
-      text-decoration: none;
-      font-weight: 700;
-      margin: 5px;
-    }
+    .button { display: inline-block; background: var(--bordeaux); color: var(--white); padding: 12px 21px; border-radius: 30px; text-decoration: none; font-weight: 700; margin: 5px; }
     .button.secondary { background: var(--white); color: var(--bordeaux); border: 1px solid var(--bordeaux); }
     section { padding: 58px 20px; }
     .intro { text-align: center; max-width: 760px; margin: 0 auto 28px; color: var(--grey); }
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 22px;
-      margin-top: 28px;
-    }
-    .card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 5px 18px rgba(80, 40, 55, .06);
-    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin-top: 28px; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 18px; overflow: hidden; box-shadow: 0 5px 18px rgba(80, 40, 55, .06); scroll-margin-top: 110px; }
     .card-content { padding: 22px; }
     .card p:last-child { margin-bottom: 0; }
-    .product-photo {
-      min-height: 155px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: var(--rose);
-      color: var(--bordeaux);
-      font-size: 3rem;
-    }
-    .collection-image {
-      display: block;
-      width: 100%;
-      height: auto;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 16px 16px 0 0;
-    }
-    .price {
-      color: var(--bordeaux);
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin: 14px 0;
-    }
+    .collection-image { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; background: #fff; }
+    .price { color: var(--bordeaux); font-size: 1.35rem; font-weight: 700; margin: 14px 0; }
     .soft { background: var(--rose-light); }
     .white-section { background: var(--white); }
-    .two-columns {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 24px;
-      align-items: start;
-    }
-    .info-box {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 22px;
-    }
-    ul { padding-left: 22px; }
+    .two-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; align-items: start; }
+    .info-box { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 22px; }
     .center { text-align: center; }
-    footer {
-      text-align: center;
-      background: var(--bordeaux);
-      color: var(--white);
-      padding: 28px 20px;
-    }
+    footer { text-align: center; background: var(--bordeaux); color: var(--white); padding: 28px 20px; }
     footer a { color: var(--white); }
     @media (max-width: 650px) {
       .header-inner { justify-content: center; }
@@ -151,21 +54,15 @@
   </style>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="brand" href="#accueil">K’démarches & créations</a>
     <nav aria-label="Navigation principale">
-      <a href="#accueil">Accueil</a>
-      <a href="#prestations">Prestations</a>
-      <a href="#boutique">Boutique</a>
-      <a href="#apropos">À propos</a>
-      <a href="#rendezvous">Rendez-vous</a>
-      <a href="#contact">Contact</a>
+      <a href="#accueil">Accueil</a><a href="#prestations">Prestations</a><a href="#boutique">Boutique</a>
+      <a href="#apropos">À propos</a><a href="#rendezvous">Rendez-vous</a><a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
-
 <main>
   <section class="hero" id="accueil">
     <div class="hero-inner">
@@ -181,22 +78,10 @@
       <h2>Aide administrative et informatique</h2>
       <p class="intro">Je vous accompagne dans vos démarches du quotidien, à votre rythme, avec simplicité et confidentialité.</p>
       <div class="cards">
-        <article class="card"><div class="card-content">
-          <h3>Aide administrative</h3>
-          <p>Classement, rédaction de courriers, aide à la compréhension de documents et accompagnement dans vos démarches.</p>
-        </div></article>
-        <article class="card"><div class="card-content">
-          <h3>Aide informatique</h3>
-          <p>Prise en main de votre ordinateur, tablette ou smartphone, aide aux réglages et aux usages du quotidien.</p>
-        </div></article>
-        <article class="card"><div class="card-content">
-          <h3>Démarches en ligne</h3>
-          <p>Accompagnement pour utiliser les sites et services en ligne, créer un compte ou remplir un formulaire.</p>
-        </div></article>
-        <article class="card"><div class="card-content">
-          <h3>Accompagnement personnalisé</h3>
-          <p>Un temps d’échange adapté à vos besoins, à domicile ou dans un lieu convenu ensemble.</p>
-        </div></article>
+        <article class="card"><div class="card-content"><h3>Aide administrative</h3><p>Classement, rédaction de courriers, aide à la compréhension de documents et accompagnement dans vos démarches.</p></div></article>
+        <article class="card"><div class="card-content"><h3>Aide informatique</h3><p>Prise en main de votre ordinateur, tablette ou smartphone, aide aux réglages et aux usages du quotidien.</p></div></article>
+        <article class="card"><div class="card-content"><h3>Démarches en ligne</h3><p>Accompagnement pour utiliser les sites et services en ligne, créer un compte ou remplir un formulaire.</p></div></article>
+        <article class="card"><div class="card-content"><h3>Accompagnement personnalisé</h3><p>Un temps d’échange adapté à vos besoins, à domicile ou dans un lieu convenu ensemble.</p></div></article>
       </div>
       <p class="center" style="margin-top:28px"><a class="button" href="https://calendly.com/lescreasdekatia86/rendez-vous-accompagnement-administratif" target="_blank" rel="noopener">Prendre rendez-vous</a></p>
     </div>
@@ -208,23 +93,22 @@
       <p class="intro">Des créations réalisées avec soin pour faire plaisir, célébrer une passion ou offrir un cadeau unique. Chaque mug est blanc et personnalisé sur demande.</p>
       <div class="cards">
         <article class="card" id="metiers">
-          <div class="product-photo" aria-label="Illustration tasse et création">☕ 🎨</div>
+          <img class="collection-image" src="collection-metiers.jpg" alt="Collection de mugs Métiers et passions : maîtresse, ATSEM, infirmière, aide-soignante, assistante maternelle, aide-ménagère, agriculteur, mécanicien et chauffeur routier" loading="lazy">
           <div class="card-content">
             <h3>Collection Métiers et passions</h3>
             <p>Des mugs inspirés des métiers, des passions et des petits clins d’œil du quotidien.</p>
-            <p><strong>Quelques idées :</strong> ATSEM, maîtresse, infirmière, assistante maternelle, aide-soignante, coiffeuse et bien d’autres.</p>
+            <p><strong>Quelques idées :</strong> ATSEM, maîtresse, infirmière, assistante maternelle, aide-soignante, aide-ménagère, agriculteur, mécanicien, chauffeur routier et bien d’autres.</p>
             <p>Un prénom ou un petit texte peut être ajouté sur demande, selon le modèle.</p>
             <p class="price">13,90 €</p>
             <a class="button" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20M%C3%A9tiers%20et%20passions." target="_blank" rel="noopener">Commander sur WhatsApp</a>
           </div>
         </article>
-
         <article class="card" id="animaux">
-          <img class="collection-image" src="file_00000000d9f8921087a9f4e31804efa8.png" alt="Collection de mugs Animaux et compagnons">
+          <img class="collection-image" src="collection-animaux.jpg" alt="Collection de mugs Animaux et compagnons : Golden Retriever, cheval, Labrador, Pupuce, berger australien et chat" loading="lazy">
           <div class="card-content">
             <h3>Collection Animaux et compagnons</h3>
             <p>Des mugs dédiés à nos compagnons à quatre pattes et aux animaux qui nous font craquer.</p>
-            <p><strong>Quelques modèles :</strong> Pupuce, berger australien, chat roux, Labrador, Golden Retriever, cheval et autres animaux sur demande.</p>
+            <p><strong>Quelques modèles :</strong> Pupuce, berger australien, chat, Labrador, Golden Retriever, cheval et autres animaux sur demande.</p>
             <p>Possibilité de demander un prénom pour personnaliser votre mug.</p>
             <p class="price">12,90 €</p>
             <a class="button" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20de%20la%20collection%20Animaux%20et%20compagnons." target="_blank" rel="noopener">Commander sur WhatsApp</a>
@@ -239,14 +123,8 @@
     <div class="section-inner">
       <h2>À propos</h2>
       <div class="two-columns">
-        <div class="info-box">
-          <h3>Un accompagnement humain</h3>
-          <p>Avec K’démarches & créations, je souhaite proposer un service de proximité fondé sur l’écoute, la patience et la bienveillance. Je prends le temps de comprendre votre besoin et de vous accompagner pas à pas.</p>
-        </div>
-        <div class="info-box">
-          <h3>Des créations personnalisées</h3>
-          <p>Je réalise également des mugs personnalisés, pensés comme de petites attentions à offrir ou à s’offrir. Chaque demande est étudiée avec soin.</p>
-        </div>
+        <div class="info-box"><h3>Un accompagnement humain</h3><p>Avec K’démarches & créations, je souhaite proposer un service de proximité fondé sur l’écoute, la patience et la bienveillance. Je prends le temps de comprendre votre besoin et de vous accompagner pas à pas.</p></div>
+        <div class="info-box"><h3>Des créations personnalisées</h3><p>Je réalise également des mugs personnalisés, pensés comme de petites attentions à offrir ou à s’offrir. Chaque demande est étudiée avec soin.</p></div>
       </div>
     </div>
   </section>
@@ -255,10 +133,7 @@
     <div class="section-inner">
       <h2>Tarifs et informations</h2>
       <p class="intro">Pour les prestations administratives et informatiques, contactez-moi afin de préciser votre besoin et d’obtenir les informations adaptées. Les prix des deux collections de mugs sont indiqués directement sur leurs fiches dans la boutique.</p>
-      <div class="info-box center">
-        <p><strong>Pour les mugs :</strong> livraison possible, frais de livraison en supplément.</p>
-        <p>La commande et les détails de personnalisation se définissent directement par WhatsApp.</p>
-      </div>
+      <div class="info-box center"><p><strong>Pour les mugs :</strong> livraison possible, frais de livraison en supplément.</p><p>La commande et les détails de personnalisation se définissent directement par WhatsApp.</p></div>
     </div>
   </section>
 
@@ -300,19 +175,15 @@
   <section id="secteur" class="soft">
     <div class="section-inner center">
       <h2>Communes desservies</h2>
-      <p>Chamberet, Treignac, Meilhards, Affieux, Soudaine-Lavinadière, Peyrissac et les communes proches, dans un rayon d’environ 20 km selon les demandes.</p>
+      <p>Chamberet, Treignac, Meilhards, Affieux, Soudaine-Lavinière, Peyrissac et les communes proches, dans un rayon d’environ 20 km selon les demandes.</p>
     </div>
   </section>
 </main>
-
 <footer>
   <p><strong>K’démarches & créations</strong></p>
   <p>Aide administrative et informatique – Mugs personnalisés</p>
   <p>© <span id="year"></span> K’démarches & créations. Tous droits réservés.</p>
 </footer>
-
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
