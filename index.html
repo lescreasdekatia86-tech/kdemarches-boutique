@@ -39,11 +39,9 @@
     .card { background:white; border:1px solid var(--border); border-radius:16px; padding:23px; box-shadow:0 5px 18px rgba(41,37,41,.045); }
     .card h3 { margin-bottom:9px; color:var(--rose-dark); font-size:19px; }
     .card p { color:var(--grey); }
-    .category-card { text-align:center; }
-    .category-card a { color:var(--rose-dark); font-weight:700; text-decoration:none; display:inline-block; margin-top:10px; }
-    .product-card { overflow:hidden; padding:0; }
-    .product-photo { height:220px; background:var(--rose-light); border-bottom:1px solid var(--border); overflow:hidden; }
-    .product-photo img { width:100%; height:100%; object-fit:cover; display:block; }
+    .product-card { overflow:hidden; padding:0; scroll-margin-top:20px; }
+    .product-photo { height:240px; background:var(--rose-light); border-bottom:1px solid var(--border); overflow:hidden; }
+    .product-photo img { width:100%; height:100%; object-fit:contain; display:block; }
     .product-info { padding:18px; }
     .price { color:var(--bordeaux)!important; font-weight:700; font-size:19px; margin:8px 0 12px; }
     .contact-box { max-width:720px; margin:auto; text-align:center; }
@@ -69,8 +67,11 @@
     <nav aria-label="Navigation principale">
       <a class="logo" href="#accueil">K’démarches <span>& créations</span></a>
       <div class="links">
-        <a href="#accueil">Accueil</a><a href="#prestations">Assistance</a>
-        <a href="#boutique">Boutique mugs</a><a href="#apropos">Qui suis-je ?</a><a href="#contact">Contact</a>
+        <a href="#accueil">Accueil</a>
+        <a href="#prestations">Assistance</a>
+        <a href="#boutique">Boutique mugs</a>
+        <a href="#apropos">Qui suis-je ?</a>
+        <a href="#contact">Contact</a>
       </div>
     </nav>
   </div>
@@ -107,45 +108,76 @@
   <div class="wrap">
     <div class="section-head">
       <h2>La boutique – Mugs personnalisés</h2>
-      <p>Un mug, une histoire, un souvenir unique ! Des créations personnalisées réalisées avec soin pour faire plaisir.</p>
-    </div>
-    <div class="cards">
-      <article class="card category-card"><h3>Mug avec prénom</h3><p>Un prénom, un motif et des couleurs au choix.</p><a href="#prenoms">Voir la catégorie ↓</a></article>
-      <article class="card category-card"><h3>Mug avec texte</h3><p>Une citation, un message ou un mot doux.</p><a href="#textes">Voir la catégorie ↓</a></article>
-      <article class="card category-card"><h3>Mug avec photo</h3><p>Vos souvenirs préférés imprimés sur un mug.</p><a href="#photos">Voir la catégorie ↓</a></article>
-      <article class="card category-card"><h3>Mug avec dessin d’enfant</h3><p>Le dessin de votre enfant sur un mug personnalisé.</p><a href="#dessins">Voir la catégorie ↓</a></article>
-      <article class="card category-card"><h3>Mug avec plusieurs photos</h3><p>Plusieurs souvenirs réunis sur un même mug.</p><a href="#plusieurs-photos">Voir la catégorie ↓</a></article>
-      <article class="card category-card"><h3>Création complexe sur mesure</h3><p>Une création imaginée spécialement pour vous.</p><a href="#sur-mesure">Voir la catégorie ↓</a></article>
+      <p>Un mug, une histoire, un souvenir unique ! Choisissez votre modèle parmi les six créations ci-dessous. Chaque catégorie apparaît une seule fois, avec sa photo, son tarif et son bouton de commande.</p>
     </div>
 
-    <div class="cards" style="margin-top:28px">
+    <!-- Les six catégories sont présentées une seule fois, avec leur photo. -->
+    <div class="cards">
       <article class="card product-card" id="prenoms">
         <div class="product-photo"><img src="file_0000000063248243bb56373cc68b4a0c.png" alt="Mug personnalisé avec prénom" loading="lazy"></div>
-        <div class="product-info"><h3>Mug avec prénom</h3><p>Un mug blanc personnalisé avec le prénom de votre choix. Une création unique réalisée avec soin.</p><p class="price">10,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20pr%C3%A9nom%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20le%20pr%C3%A9nom%20souhait%C3%A9%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Mug avec prénom</h3>
+          <p>Un mug blanc personnalisé avec le prénom de votre choix. Une création unique réalisée avec soin.</p>
+          <p class="price">10,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20pr%C3%A9nom%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20le%20pr%C3%A9nom%20souhait%C3%A9%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </div>
       </article>
+
       <article class="card product-card" id="textes">
         <div class="product-photo"><img src="mug-texte.jpg" alt="Mug personnalisé avec texte" loading="lazy"></div>
-        <div class="product-info"><h3>Mug avec texte</h3><p>Un message, une citation ou un mot doux pour faire plaisir à une personne spéciale.</p><p class="price">10,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20texte%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20mon%20texte%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Mug avec texte</h3>
+          <p>Un message, une citation ou un mot doux pour faire plaisir à une personne spéciale.</p>
+          <p class="price">10,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20texte%20au%20prix%20de%2010%2C90%20%E2%82%AC.%20Voici%20mon%20texte%20%3A" target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </div>
       </article>
+
       <article class="card product-card" id="photos">
         <div class="product-photo"><img src="mug-souvenir-photo.jpg" alt="Mug personnalisé avec photo" loading="lazy"></div>
-        <div class="product-info"><h3>Mug avec photo</h3><p>Un mug personnalisé avec votre photo préférée pour conserver un joli souvenir.</p><p class="price">11,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20photo%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20ma%20photo." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Mug avec photo</h3>
+          <p>Un mug personnalisé avec votre photo préférée pour conserver un joli souvenir.</p>
+          <p class="price">11,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20photo%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20ma%20photo." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </div>
       </article>
+
       <article class="card product-card" id="dessins">
         <div class="product-photo"><img src="mug-dessin-enfant.jpg" alt="Mug avec dessin d’enfant" loading="lazy"></div>
-        <div class="product-info"><h3>Mug avec dessin d’enfant</h3><p>Transformez le dessin de votre enfant en un souvenir personnalisé et original.</p><p class="price">11,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20dessin%20d%27enfant%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20le%20dessin." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Mug avec dessin d’enfant</h3>
+          <p>Transformez le dessin de votre enfant en un souvenir personnalisé et original.</p>
+          <p class="price">11,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20dessin%20d%27enfant%20au%20prix%20de%2011%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20le%20dessin." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </div>
       </article>
+
       <article class="card product-card" id="plusieurs-photos">
         <div class="product-photo"><img src="mug-plusieurs-photos.jpg" alt="Mug personnalisé avec plusieurs photos" loading="lazy"></div>
-        <div class="product-info"><h3>Mug avec plusieurs photos</h3><p>Réunissez plusieurs souvenirs et photos sur un seul mug personnalisé.</p><p class="price">12,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20plusieurs%20photos%20au%20prix%20de%2012%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20mes%20photos." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Mug avec plusieurs photos</h3>
+          <p>Réunissez plusieurs souvenirs et photos sur un seul mug personnalisé.</p>
+          <p class="price">12,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20commander%20un%20mug%20avec%20plusieurs%20photos%20au%20prix%20de%2012%2C90%20%E2%82%AC.%20Je%20souhaite%20vous%20envoyer%20mes%20photos." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp</a>
+        </div>
       </article>
+
       <article class="card product-card" id="sur-mesure">
         <div class="product-photo"><img src="mug-creation-sur-mesure.jpg" alt="Mug personnalisé créé sur mesure" loading="lazy"></div>
-        <div class="product-info"><h3>Création complexe sur mesure</h3><p>Une création personnalisée imaginée selon vos envies, vos idées et votre projet.</p><p class="price">À partir de 13,90 €</p><a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20cr%C3%A9ation%20complexe%20sur%20mesure%20%C3%A0%20partir%20de%2013%2C90%20%E2%82%AC.%20Voici%20mon%20id%C3%A9e%20%3A" target="_blank" rel="noopener noreferrer">Demander un devis sur WhatsApp</a></div>
+        <div class="product-info">
+          <h3>Création complexe sur mesure</h3>
+          <p>Une création personnalisée imaginée selon vos envies, vos idées et votre projet.</p>
+          <p class="price">À partir de 13,90 €</p>
+          <a class="btn" href="https://wa.me/33668026342?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20cr%C3%A9ation%20complexe%20sur%20mesure%20%C3%A0%20partir%20de%2013%2C90%20%E2%82%AC.%20Voici%20mon%20id%C3%A9e%20%3A" target="_blank" rel="noopener noreferrer">Demander un devis sur WhatsApp</a>
+        </div>
       </article>
     </div>
 
-    <div class="delivery"><h3>Livraison possible</h3><p>Les créations peuvent être livrées. Les frais de livraison sont en supplément et seront précisés lors de la commande.</p></div>
+    <div class="delivery">
+      <h3>Livraison possible</h3>
+      <p>Les créations peuvent être livrées. Les frais de livraison sont en supplément et seront précisés lors de la commande.</p>
+    </div>
     <p class="notice">Personnalisation sur demande. Une idée cadeau originale pour toutes les occasions : anniversaire, fête des mères, fête des pères, maîtresse, nounou et bien d’autres événements.</p>
   </div>
 </section>
@@ -183,7 +215,10 @@
 
 <section class="section soft" id="contact">
   <div class="wrap">
-    <div class="section-head"><h2>Me contacter</h2><p>Je suis à votre disposition pour répondre à vos questions et discuter de votre projet de mug personnalisé.</p></div>
+    <div class="section-head">
+      <h2>Me contacter</h2>
+      <p>Je suis à votre disposition pour répondre à vos questions et discuter de votre projet de mug personnalisé.</p>
+    </div>
     <div class="contact-box card">
       <p><strong>K’démarches & créations</strong></p>
       <p>📍 Chamberet et ses alentours (rayon de 20 km)</p>
@@ -221,3 +256,4 @@
 </footer>
 </body>
 </html>
+
